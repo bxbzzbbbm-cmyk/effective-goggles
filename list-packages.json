@@ -1,0 +1,107 @@
+{
+  "platform": "Termux",
+  "architecture": "aarch64",
+  "package_manager": "pkg/dpkg",
+  "packages": [
+    {
+      "name": "abseil-cpp",
+      "version": "20250814.1",
+      "repo": "stable"
+    },
+    {
+      "name": "android-tools",
+      "version": "35.0.2-7",
+      "repo": "stable"
+    },
+    {
+      "name": "apt",
+      "version": "3.1.15",
+      "repo": "stable"
+    },
+    {
+      "name": "awscli",
+      "version": "2.35.4",
+      "repo": "stable"
+    },
+    {
+      "name": "bash",
+      "version": "5.3.9",
+      "repo": "stable"
+    },
+    {
+      "name": "clang",
+      "version": "21.1.8-2",
+      "repo": "stable"
+    },
+    {
+      "name": "curl",
+      "version": "8.20.0",
+      "repo": "stable"
+    },
+    {
+      "name": "git",
+      "version": "2.54.0",
+      "repo": "stable"
+    },
+    {
+      "name": "golang",
+      "version": "1.26.4",
+      "repo": "stable"
+    },
+    {
+      "name": "gh",
+      "version": "2.95.0",
+      "repo": "stable"
+    },
+    {
+      "name": "gh-codespace-create",
+      "version": "1.0",
+      "repo": "local"
+    },
+    {
+      "name": "gstreamer",
+      "version": "1.28.4",
+      "repo": "stable"
+    },
+    {
+      "name": "gtk3",
+      "version": "3.24.52",
+      "repo": "x11"
+    },
+    {
+      "name": "json-c",
+      "version": "0.18-2",
+      "repo": "stable"
+    },
+    {
+      "name": "krb5",
+      "version": "1.22.2",
+      "repo": "stable"
+    },
+    {
+      "name": "ldns",
+      "version": "1.8.4-1",
+      "repo": "stable"
+    },
+    {
+      "name": "less",
+      "version": "702",
+      "repo": "stable"
+    },
+    {
+      "name": "nodejs",
+      "version": "installed",
+      "repo": "stable"
+    },
+    {
+      "name": "python",
+      "version": "installed",
+      "repo": "stable"
+    },
+    {
+      "name": "aichat",
+      "version": "installed",
+      "repo": "stable"
+    }
+  ]
+}
